@@ -201,10 +201,12 @@
             <li class="team-item">
               <img
                 class="team-img"
+                srcset="./images/team-1.jpg 1x, ./images/team-1@2x.jpg 2x"
                 src="./images/team-1.jpg"
                 alt="team-1"
                 width="264"
                 height="260"
+                loading="lazy"
               />
               <div class="team-container">
                 <h3 class="team-title">Mark Guerrero</h3>
@@ -245,10 +247,12 @@
             <li class="team-item">
               <img
                 class="team-img"
+                srcset="./images/team-2.jpg 1x, ./images/team-2@2x.jpg 2x"
                 src="./images/team-2.jpg"
                 alt="team-2"
                 width="264"
                 height="260"
+                loading="lazy"
               />
               <div class="team-container">
                 <h3 class="team-title">Tom Ford</h3>
@@ -288,10 +292,12 @@
             <li class="team-item">
               <img
                 class="team-img"
+                srcset="./images/team-3.jpg 1x, ./images/team-3@2x.jpg 2x"
                 src="./images/team-3.jpg"
                 alt="team-3"
                 width="264"
                 height="260"
+                loading="lazy"
               />
               <div class="team-container">
                 <h3 class="team-title">Camila Garcia</h3>
@@ -331,10 +337,12 @@
             <li class="team-item">
               <img
                 class="team-img"
+                srcset="./images/team-4.jpg 1x, ./images/team-4@2x.jpg 2x"
                 src="./images/team-4.jpg"
                 alt="team-4"
                 width="264"
                 height="260"
+                loading="lazy"
               />
               <div class="team-container">
                 <h3 class="team-title">Daniel Wilson</h3>
@@ -374,19 +382,40 @@
           </ul>
         </div>
       </section>
-      <section class="page-portfolio hidden">
+      <section class="page-portfolio">
         <div class="container">
           <h2 class="portfolio-header">Our Portfolio</h2>
           <ul class="portfolio-list">
             <li class="portfolio-item">
               <div class="portfolio-overlay">
-                <img
-                  class="portfolio-img"
-                  src="./images/porfolio-1.jpg"
-                  alt="portfolio-1"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    media="(max-width:767px)"
+                    srcset="
+                      ./images/portfolio-1_s.jpg    1x,
+                      ./images/portfolio-1_s@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:768px)"
+                    srcset="
+                      ./images/portfolio-1_m.jpg    1x,
+                      ./images/portfolio-1_m@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:1158px)"
+                    srcset="
+                      ./images/portfolio-1_l.jpg    1x,
+                      ./images/portfolio-1_l@2x.jpg 2x
+                    "
+                  />
+                  <img
+                    class="portfolio-img"
+                    src="./images/portfolio-1_s.jpg"
+                    alt="portfolio-1"
+                  />
+                </picture>
                 <p class="portfolio-overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -400,13 +429,34 @@
             </li>
             <li class="portfolio-item">
               <div class="portfolio-overlay">
-                <img
-                  class="portfolio-img"
-                  src="./images/portfolio-2.jpg"
-                  alt="portfolio-2"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    media="(max-width:767px)"
+                    srcset="
+                      ./images/portfolio-2_s.jpg    1x,
+                      ./images/portfolio-2_s@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:768px)"
+                    srcset="
+                      ./images/portfolio-2_m.jpg    1x,
+                      ./images/portfolio-2_m@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:1158px)"
+                    srcset="
+                      ./images/portfolio-2_l.jpg    1x,
+                      ./images/portfolio-2_l@2x.jpg 2x
+                    "
+                  />
+                  <img
+                    class="portfolio-img"
+                    src="./images/portfolio-2_s.jpg"
+                    alt="portfolio-2"
+                  />
+                </picture>
                 <p class="portfolio-overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -420,13 +470,34 @@
             </li>
             <li class="portfolio-item">
               <div class="portfolio-overlay">
-                <img
-                  class="portfolio-img"
-                  src="./images/portfolio-3.jpg"
-                  alt="portfolio-3"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    media="(max-width:767px)"
+                    srcset="
+                      ./images/portfolio-3_s.jpg    1x,
+                      ./images/portfolio-3_s@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:768px)"
+                    srcset="
+                      ./images/portfolio-3_m.jpg    1x,
+                      ./images/portfolio-3_m@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:1158px)"
+                    srcset="
+                      ./images/portfolio-3_l.jpg    1x,
+                      ./images/portfolio-3_l@2x.jpg 2x
+                    "
+                  />
+                  <img
+                    class="portfolio-img"
+                    src="./images/portfolio-3_s.jpg"
+                    alt="portfolio-3"
+                  />
+                </picture>
                 <p class="portfolio-overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -440,13 +511,34 @@
             </li>
             <li class="portfolio-item">
               <div class="portfolio-overlay">
-                <img
-                  class="portfolio-img"
-                  src="./images/portfolio-4.jpg"
-                  alt="portfolio-4"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    media="(max-width:767px)"
+                    srcset="
+                      ./images/portfolio-4_s.jpg    1x,
+                      ./images/portfolio-4_s@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:768px)"
+                    srcset="
+                      ./images/portfolio-4_m.jpg    1x,
+                      ./images/portfolio-4_m@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:1158px)"
+                    srcset="
+                      ./images/portfolio-4_l.jpg    1x,
+                      ./images/portfolio-4_l@2x.jpg 2x
+                    "
+                  />
+                  <img
+                    class="portfolio-img"
+                    src="./images/portfolio-4s.jpg"
+                    alt="portfolio-"
+                  />
+                </picture>
                 <p class="portfolio-overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -460,13 +552,34 @@
             </li>
             <li class="portfolio-item">
               <div class="portfolio-overlay">
-                <img
-                  class="portfolio-img"
-                  src="./images/portfolio-5.jpg"
-                  alt="portfolio-5"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    media="(max-width:767px)"
+                    srcset="
+                      ./images/portfolio-5_s.jpg    1x,
+                      ./images/portfolio-5_s@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:768px)"
+                    srcset="
+                      ./images/portfolio-5_m.jpg    1x,
+                      ./images/portfolio-5_m@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:1158px)"
+                    srcset="
+                      ./images/portfolio-5_l.jpg    1x,
+                      ./images/portfolio-5_l@2x.jpg 2x
+                    "
+                  />
+                  <img
+                    class="portfolio-img"
+                    src="./images/portfolio-5_s.jpg"
+                    alt="portfolio-5"
+                  />
+                </picture>
                 <p class="portfolio-overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -480,13 +593,34 @@
             </li>
             <li class="portfolio-item">
               <div class="portfolio-overlay">
-                <img
-                  class="portfolio-img"
-                  src="./images/portfolio-6.jpg"
-                  alt="portfolio-6"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    media="(max-width:767px)"
+                    srcset="
+                      ./images/portfolio-6_s.jpg    1x,
+                      ./images/portfolio-6_s@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:768px)"
+                    srcset="
+                      ./images/portfolio-6_m.jpg    1x,
+                      ./images/portfolio-6_m@2x.jpg 2x
+                    "
+                  />
+                  <source
+                    media="(min-width:1158px)"
+                    srcset="
+                      ./images/portfolio-6_l.jpg    1x,
+                      ./images/portfolio-6_l@2x.jpg 2x
+                    "
+                  />
+                  <img
+                    class="portfolio-img"
+                    src="./images/portfolio-6_s.jpg"
+                    alt="portfolio-6"
+                  />
+                </picture>
                 <p class="portfolio-overlay-text">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -568,7 +702,7 @@
         </div>
       </div>
     </footer>
-    <div class="modal-overlay hidden" data-modal>
+    <div class="modal-overlay" data-modal>
       <div class="modal">
         <button type="button" class="modal-btn-close" data-modal-close>
           <svg class="modal-icon" width="8" height="8">
@@ -643,8 +777,10 @@
                   <use href="./images/icons.svg#icon-click"></use>
                 </svg>
               </span>
-              I accept the terms and conditions of the
-              <a class="privacy-accent" href="">Privacy Policy</a></label
+              <span
+                >I accept the terms and conditions of the
+                <a class="privacy-accent" href="">Privacy Policy</a></span
+              ></label
             >
           </div>
           <button class="modal-btn-submit" type="submit">Send</button>

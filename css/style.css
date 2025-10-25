@@ -261,10 +261,6 @@ background-color: transparent;
     border 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.menu-icon {
-    fill: currentColor;
-}
-
 .mobile-menu-nav {
     margin-bottom: auto;
 }

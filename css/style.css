@@ -262,7 +262,7 @@ background-color: transparent;
 }
 
 .menu-icon {
-    fill: #2e2f42;
+    fill: currentColor;
 }
 
 .mobile-menu-nav {
@@ -300,6 +300,7 @@ background-color: transparent;
     line-height: 1.2;
     letter-spacing: 0.02em;
     color: #434455;
+    font-style: normal;
 }
 
 .mobile-menu-contact-link-accent {
@@ -308,6 +309,7 @@ background-color: transparent;
     line-height: 1.2;
     letter-spacing: 0.02em;
     color: #4d5ae5;
+    font-style: normal;
 }
 
 .mobile-menu-social {
@@ -332,7 +334,7 @@ background-color: transparent;
 }
 
 .social-icon {
-    fill: #2e2f42;;
+    fill: correntColor;
 }
 
 @media screen and (min-width: 768px) {
@@ -355,13 +357,14 @@ background-color: transparent;
     background-position: center;
     margin: 0 auto;
     background-repeat: no-repeat;
+    max-width: 320px;
 }
 
 @media (min-resolution:192dpi) {
     .hero {
         background-image: linear-gradient(rgba(46, 47, 66, 0.7),
-                rgba(46, 47, 66, 0.7)),
-            rl(../images/background-image_s@2x.jpg);
+            rgba(46, 47, 66, 0.7)),
+            url(../images/background-image_s@2x.jpg);
     }
 }
 
@@ -371,6 +374,7 @@ background-color: transparent;
     background-image: linear-gradient(rgba(46, 47, 66, 0.7),
         rgba(46, 47, 66, 0.7)),
         url(../images/background-image_m.jpg);
+    max-width: 768px;
 }
 
 @media (min-resolution:192dpi) {
@@ -389,6 +393,7 @@ background-color: transparent;
         background-image: linear-gradient(rgba(46, 47, 66, 0.7),
             rgba(46, 47, 66, 0.7)),
             url(../images/background-image_l.jpg);
+        max-width: 1440px;
     }
 @media (min-resolution:192dpi) {
     .hero {
@@ -611,7 +616,7 @@ background-color: transparent;
 
 .team-list {
     display: flex;
-    gap: 24px;
+    gap: 72px;
     flex-wrap: wrap;
     justify-content: space-around;
 }
@@ -983,6 +988,12 @@ background-color: transparent;
     color: #fff;
 }
 
+@media only screen and (max-width: 767px) {
+  .footer-label {
+    margin-bottom: 16px;
+  } 
+}
+
 .footer-input {
     border: 1px solid #fff;
     border-radius: 4px;
@@ -996,7 +1007,6 @@ background-color: transparent;
     line-height: 2;
     letter-spacing: 0.04em;
     color: #fff;
-    margin-bottom: 16px;
 }
 
 @media only screen and (min-width: 768px) {
